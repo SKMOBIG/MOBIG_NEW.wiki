@@ -20,7 +20,7 @@
   
 2. 원격 git 연결  
 * git remote add origin git@github.com:[github url]  
-  (새로만든 repository: git@github.com:SKMOBIG/MOBIG_NEW.git)
+  (새로만든 repository: git@github.com:SKMOBIG/MOBIG_NEW.git)   
     : remote를 origin 이름으로 등록
 * git remote -v  
     : remote 확인가능
